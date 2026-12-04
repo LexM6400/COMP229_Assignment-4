@@ -18,6 +18,10 @@ export default function Home() {
           continuing to grow as a game programmer and designer.
         </p>
 
+        <p>
+        I'm currently expanding my portfolio with new game development,
+        web applications, and programming projects.
+        </p>
         <h2>What I Work With</h2>
         <p>
           C#, Java, JavaScript, React, Unity, Blender, HTML, CSS, DaVinci Resolve,
